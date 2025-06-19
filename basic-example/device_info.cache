@@ -1,6 +1,7 @@
 {
 	"alpha" : false,
 	"color" : false,
+	"configuration" : "",
 	"fw_version" : "1.2.4",
 	"id" : "InstalledExamples-basic-example",
 	"interlock" : false,
